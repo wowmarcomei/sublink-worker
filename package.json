@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build-vercel.mjs",
-    "deploy": "npm run setup-kv && wrangler deploy",
+    "deploy": "wrangler deploy",
     "dev": "wrangler dev",
     "start": "wrangler dev",
     "test": "vitest run",
@@ -14,10 +14,10 @@
     "dev:node": "npm run build:node && node dist/node-server.cjs"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "^0.16.8",
+    "@cloudflare/vitest-pool-workers": "^0.21.3",
     "esbuild": "^0.28.1",
     "vitest": "^4.1.7",
-    "wrangler": "^4.51.0"
+    "wrangler": "^4.123.0"
   },
   "dependencies": {
     "esbuild-register": "^3.6.0",
